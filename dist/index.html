@@ -455,6 +455,18 @@
       line-height: 1.4;
     }
 
+    .project-card .demo-link {
+      align-self: flex-start;
+      margin-top: 0.75rem;
+      font-size: 0.8rem;
+      font-weight: 500;
+      color: var(--accent-light);
+    }
+
+    .project-card .demo-link:hover {
+      color: var(--text-primary);
+    }
+
     /* Footer */
     footer {
       text-align: center;
@@ -643,18 +655,239 @@
             <h3><a href="https://github.com/lifeart/glimmer-next" target="_blank" rel="noopener noreferrer">glimmer-next (GXT)</a></h3>
             <p class="description">Next-gen Glimmer VM runtime. 5x smaller bundle (7kb gzipped), same powerful templating.</p>
             <span class="tech">TypeScript, Vite, SSR, Reactive Rendering</span>
+            <a class="demo-link" href="https://g-next.netlify.app/" target="_blank" rel="noopener noreferrer">Live demo →</a>
+          </article>
+          <article class="project-card">
+            <span class="year">2026</span>
+            <h3><a href="https://github.com/lifeart/async-dom" target="_blank" rel="noopener noreferrer">async-dom</a></h3>
+            <p class="description">Runs the whole app in a Web Worker against a virtual DOM API and streams the changes to the main thread.</p>
+            <span class="tech">TypeScript, Web Workers, npm</span>
+            <a class="demo-link" href="https://lifeart.github.io/async-dom/" target="_blank" rel="noopener noreferrer">Live demo →</a>
           </article>
           <article class="project-card">
             <span class="year">2023</span>
             <h3><a href="https://github.com/lifeart/demo-ember-vite" target="_blank" rel="noopener noreferrer">demo-ember-vite</a></h3>
             <p class="description">Pioneered Ember.js on Vite. Instant HMR, modern DX, proving new build paradigms.</p>
             <span class="tech">Ember.js, Vite, TypeScript, Playwright</span>
+            <a class="demo-link" href="https://stackblitz.com/github/lifeart/demo-ember-vite" target="_blank" rel="noopener noreferrer">Open in StackBlitz →</a>
           </article>
           <article class="project-card">
             <span class="year">2019</span>
             <h3><a href="https://github.com/lifeart/ember-language-server" target="_blank" rel="noopener noreferrer">ember-language-server</a></h3>
             <p class="description">IDE intelligence for Ember developers. Autocomplete, go-to-definition, diagnostics.</p>
             <span class="tech">TypeScript, LSP, Webpack, Jest, AST</span>
+          </article>
+        </div>
+      </div>
+
+      <div class="category">
+        <h3 class="category-title">AI &amp; Machine Learning</h3>
+        <div class="projects-grid">
+          <article class="project-card">
+            <span class="year">2026</span>
+            <h3><a href="https://github.com/lifeart/smart-home-gpt2-tool" target="_blank" rel="noopener noreferrer">smart-home-gpt2-tool</a></h3>
+            <p class="description">GPT-2 (124M) fine-tuned to turn voice and text commands into JSON calls for 123 smart-home functions. Runs in the browser. Builds on barometech/smart-home-gpt2.</p>
+            <span class="tech">PyTorch, Hugging Face, ONNX, WebGPU, Whisper</span>
+            <a class="demo-link" href="https://lifeart.github.io/smart-home-gpt2-tool/" target="_blank" rel="noopener noreferrer">Live demo →</a>
+          </article>
+          <article class="project-card">
+            <span class="year">2026</span>
+            <h3><a href="https://github.com/lifeart/playhd" target="_blank" rel="noopener noreferrer">playhd</a></h3>
+            <p class="description">SD→HD video upscaling in the browser. Upscales sparse keyframes on the GPU and fills in the rest using the codec's motion vectors.</p>
+            <span class="tech">PyTorch, WebGPU / WGSL, FFmpeg → WASM</span>
+            <a class="demo-link" href="https://lifeart.github.io/playhd/" target="_blank" rel="noopener noreferrer">Live demo (WebGPU) →</a>
+          </article>
+          <article class="project-card">
+            <span class="year">2026</span>
+            <h3><a href="https://github.com/lifeart/weight-codec" target="_blank" rel="noopener noreferrer">weight-codec</a></h3>
+            <p class="description">Stores one base model plus small entropy-coded deltas instead of full fine-tunes. The demo rebuilds an Instruct model from its delta and runs it in the browser.</p>
+            <span class="tech">Python, PyTorch, rANS, JavaScript</span>
+            <a class="demo-link" href="https://lifeart.github.io/weight-codec/" target="_blank" rel="noopener noreferrer">Live demo →</a>
+          </article>
+          <article class="project-card">
+            <span class="year">2026</span>
+            <h3><a href="https://lifeart.github.io/remont/" target="_blank" rel="noopener noreferrer">remont</a></h3>
+            <p class="description">Renovation knowledge base built by an LLM from 1,889 YouTube videos: 28k claims, each linked to the second of the video it came from. Russian UI.</p>
+            <span class="tech">Python, DeepSeek, yt-dlp, single-file HTML</span>
+            <a class="demo-link" href="https://lifeart.github.io/remont/" target="_blank" rel="noopener noreferrer">Live demo →</a>
+          </article>
+        </div>
+      </div>
+
+      <div class="category">
+        <h3 class="category-title">Media & Graphics</h3>
+        <div class="projects-grid">
+          <article class="project-card">
+            <span class="year">2026</span>
+            <h3><a href="https://github.com/lifeart/openrv-web" target="_blank" rel="noopener noreferrer">openrv-web</a></h3>
+            <p class="description">Open RV player for the web. Professional VFX media review in the browser.</p>
+            <span class="tech">TypeScript, WebGL2, Canvas, Vite</span>
+            <a class="demo-link" href="https://lifeart.github.io/openrv-web/" target="_blank" rel="noopener noreferrer">Live demo →</a>
+          </article>
+          <article class="project-card">
+            <span class="year">2026</span>
+            <h3><a href="https://github.com/lifeart/gto-js" target="_blank" rel="noopener noreferrer">gto-js</a></h3>
+            <p class="description">Parse and render Open RV files in JavaScript. VFX pipeline meets web tech.</p>
+            <span class="tech">TypeScript, Binary Parsing, Gzip</span>
+            <a class="demo-link" href="https://lifeart.github.io/gto-js/" target="_blank" rel="noopener noreferrer">Live demo →</a>
+          </article>
+          <article class="project-card">
+            <span class="year">2026</span>
+            <h3><a href="https://github.com/lifeart/fla-viewer" target="_blank" rel="noopener noreferrer">fla-viewer</a></h3>
+            <p class="description">View Adobe Flash source files. Preserve and explore legacy animations.</p>
+            <span class="tech">TypeScript, WebCodecs, Canvas 2D</span>
+            <a class="demo-link" href="https://lifeart.github.io/fla-viewer/" target="_blank" rel="noopener noreferrer">Live demo →</a>
+          </article>
+          <article class="project-card">
+            <span class="year">2025</span>
+            <h3><a href="https://github.com/lifeart/sm-annotate" target="_blank" rel="noopener noreferrer">sm-annotate</a></h3>
+            <p class="description">Draw on top of video and images: shapes, arrows, text, frame cropping, copying notes to nearby frames.</p>
+            <span class="tech">TypeScript, Canvas</span>
+            <a class="demo-link" href="https://lifeart.github.io/sm-annotate/" target="_blank" rel="noopener noreferrer">Live demo →</a>
+          </article>
+          <article class="project-card">
+            <span class="year">2026</span>
+            <h3><a href="https://github.com/lifeart/birdgame" target="_blank" rel="noopener noreferrer">birdgame</a></h3>
+            <p class="description">3D flying game with 7 birds and 5 locations. Multiplayer over WebSocket or WebRTC, single-player offline.</p>
+            <span class="tech">TypeScript, Three.js, WebRTC, PWA</span>
+            <a class="demo-link" href="https://lifeart.github.io/birdgame/" target="_blank" rel="noopener noreferrer">Play →</a>
+          </article>
+          <article class="project-card">
+            <span class="year">2026</span>
+            <h3><a href="https://lifeart.github.io/beat-samurai/" target="_blank" rel="noopener noreferrer">beat-samurai</a></h3>
+            <p class="description">Rhythm game: slice blocks to the beat with hand tracking, mouse, touch or a phone as a controller. Beatmaps are generated from any audio in real time.</p>
+            <span class="tech">TypeScript, Three.js, MediaPipe, Essentia.js, WebRTC</span>
+            <a class="demo-link" href="https://lifeart.github.io/beat-samurai/" target="_blank" rel="noopener noreferrer">Play →</a>
+          </article>
+        </div>
+      </div>
+
+      <div class="category">
+        <h3 class="category-title">Audio &amp; Hardware</h3>
+        <div class="projects-grid">
+          <article class="project-card">
+            <span class="year">2026</span>
+            <h3><a href="https://github.com/lifeart/echoscope" target="_blank" rel="noopener noreferrer">echoscope</a></h3>
+            <p class="description">Sonar in the browser: plays chirps through the speakers, records the echoes and draws a range-angle heatmap.</p>
+            <span class="tech">TypeScript, Web Audio API, DSP, Canvas</span>
+            <a class="demo-link" href="https://lifeart.github.io/echoscope/" target="_blank" rel="noopener noreferrer">Live demo →</a>
+          </article>
+          <article class="project-card">
+            <span class="year">2026</span>
+            <h3><a href="https://github.com/lifeart/ya-namp" target="_blank" rel="noopener noreferrer">ya-namp</a></h3>
+            <p class="description">Yandex Music player with a Winamp-style UI, spectrum analyzer and 10-band EQ. The demo plays synthesized tracks offline.</p>
+            <span class="tech">TypeScript, Web Audio API, Vite, Express</span>
+            <a class="demo-link" href="https://lifeart.github.io/ya-namp/" target="_blank" rel="noopener noreferrer">Live demo →</a>
+          </article>
+          <article class="project-card">
+            <span class="year">2026</span>
+            <h3><a href="https://github.com/lifeart/lull" target="_blank" rel="noopener noreferrer">lull</a></h3>
+            <p class="description">Turns old iPhones and iPads into white-noise speakers for a nursery, controlled from your phone. Nothing to install.</p>
+            <span class="tech">JavaScript, PWA, WebSocket, Web Audio API</span>
+            <a class="demo-link" href="https://lifeart.github.io/lull/" target="_blank" rel="noopener noreferrer">Live demo →</a>
+          </article>
+          <article class="project-card">
+            <span class="year">2026</span>
+            <h3><a href="https://github.com/lifeart/dr500ui" target="_blank" rel="noopener noreferrer">dr500ui</a></h3>
+            <p class="description">Web app for a discontinued satellite signal meter. The Bluetooth protocol was reverse-engineered from the Android app.</p>
+            <span class="tech">JavaScript, Web Serial, Bluetooth SPP, PWA</span>
+            <a class="demo-link" href="https://lifeart.github.io/dr500ui/?sim" target="_blank" rel="noopener noreferrer">Demo with simulator →</a>
+          </article>
+        </div>
+      </div>
+
+      <div class="category">
+        <h3 class="category-title">Apps &amp; Utilities</h3>
+        <div class="projects-grid">
+          <article class="project-card">
+            <span class="year">2026</span>
+            <h3><a href="https://github.com/lifeart/md-view" target="_blank" rel="noopener noreferrer">md-view</a></h3>
+            <p class="description">Native macOS markdown viewer. Double-click a .md file and it opens rendered in about 0.4 s, with GFM, math and Mermaid.</p>
+            <span class="tech">Go, Wails, WKWebView</span>
+            <a class="demo-link" href="https://lifeart.github.io/md-view/" target="_blank" rel="noopener noreferrer">Site &amp; live demo →</a>
+          </article>
+          <article class="project-card">
+            <span class="year">2026</span>
+            <h3><a href="https://lifeart.github.io/milk-journal/" target="_blank" rel="noopener noreferrer">milk-journal</a></h3>
+            <p class="description">Logbook for a milk collection point: intake by shift, payable weight by fat and protein, compliance checks, statements and receipts. Works offline. Russian UI.</p>
+            <span class="tech">React, TypeScript, IndexedDB, PWA</span>
+            <a class="demo-link" href="https://lifeart.github.io/milk-journal/" target="_blank" rel="noopener noreferrer">Live demo →</a>
+          </article>
+          <article class="project-card">
+            <span class="year">2026</span>
+            <h3><a href="https://github.com/lifeart/iptables-manager" target="_blank" rel="noopener noreferrer">iptables-manager</a></h3>
+            <p class="description">Desktop app for managing iptables rules on remote Linux servers over SSH. One rule covers both IPv4 and IPv6.</p>
+            <span class="tech">Rust, Tauri 2, TypeScript, SSH</span>
+            <a class="demo-link" href="https://lifeart.github.io/iptables-manager/" target="_blank" rel="noopener noreferrer">Live demo →</a>
+          </article>
+          <article class="project-card">
+            <span class="year">2026</span>
+            <h3><a href="https://github.com/lifeart/tsctl" target="_blank" rel="noopener noreferrer">tsctl</a></h3>
+            <p class="description">Picks the Tailscale exit node for each OpenWRT router from a drag-and-drop zone graph. One Go binary.</p>
+            <span class="tech">Go, Tailscale tsnet, OpenWRT</span>
+            <a class="demo-link" href="https://lifeart.github.io/tsctl/" target="_blank" rel="noopener noreferrer">Live demo →</a>
+          </article>
+          <article class="project-card">
+            <span class="year">2026</span>
+            <h3><a href="https://github.com/lifeart/focus" target="_blank" rel="noopener noreferrer">focus</a></h3>
+            <p class="description">Brain-training app for teens: Go/No-Go, N-Back, Flanker and visual search, with adaptive difficulty. Works offline.</p>
+            <span class="tech">TypeScript, Web Audio API, PWA</span>
+            <a class="demo-link" href="https://lifeart.github.io/focus/" target="_blank" rel="noopener noreferrer">Live demo →</a>
+          </article>
+          <article class="project-card">
+            <span class="year">2025</span>
+            <h3><a href="https://github.com/lifeart/tpt" target="_blank" rel="noopener noreferrer">tpt</a></h3>
+            <p class="description">Teleprompter in the browser with voice-follow scrolling, an RSVP reading mode and remote control.</p>
+            <span class="tech">TypeScript, Web Speech API, PWA</span>
+            <a class="demo-link" href="https://lifeart.github.io/tpt/" target="_blank" rel="noopener noreferrer">Live demo →</a>
+          </article>
+        </div>
+      </div>
+
+      <div class="category">
+        <h3 class="category-title">Built with GXT</h3>
+        <div class="projects-grid">
+          <article class="project-card">
+            <span class="year">2024</span>
+            <h3><a href="https://github.com/lifeart/doc-hash" target="_blank" rel="noopener noreferrer">doc-hash</a></h3>
+            <p class="description">Builds certification sheets for expert reports: hashes the attached files and exports a .docx. Russian UI.</p>
+            <span class="tech">GXT, TypeScript, hash-wasm, docx</span>
+            <a class="demo-link" href="https://lifeart.github.io/doc-hash/" target="_blank" rel="noopener noreferrer">Live demo →</a>
+          </article>
+          <article class="project-card">
+            <span class="year">2024</span>
+            <h3><a href="https://github.com/lifeart/track-it" target="_blank" rel="noopener noreferrer">track-it</a></h3>
+            <p class="description">Time tracker: tasks with labels, logged durations, monthly totals and a timetable per task.</p>
+            <span class="tech">GXT, TypeScript, Tailwind, date-fns</span>
+            <a class="demo-link" href="https://lifeart.github.io/track-it/" target="_blank" rel="noopener noreferrer">Live demo →</a>
+          </article>
+          <article class="project-card">
+            <span class="year">2024</span>
+            <h3><a href="https://github.com/lifeart/gxt-game-2048" target="_blank" rel="noopener noreferrer">gxt-game-2048</a></h3>
+            <p class="description">The 2048 puzzle, written with GXT and OpenAI o1.</p>
+            <span class="tech">GXT, TypeScript, Tailwind, PWA</span>
+            <a class="demo-link" href="https://lifeart.github.io/gxt-game-2048/" target="_blank" rel="noopener noreferrer">Play →</a>
+          </article>
+          <article class="project-card">
+            <span class="year">2024</span>
+            <h3><a href="https://github.com/lifeart/ndfl-calc" target="_blank" rel="noopener noreferrer">ndfl-calc</a></h3>
+            <p class="description">Calculator for Russia's progressive personal income tax.</p>
+            <span class="tech">GXT, TypeScript, Tailwind</span>
+            <a class="demo-link" href="https://lifeart.github.io/ndfl-calc/" target="_blank" rel="noopener noreferrer">Live demo →</a>
+          </article>
+          <article class="project-card">
+            <span class="year">2024</span>
+            <h3><a href="https://github.com/lifeart/walk-calc" target="_blank" rel="noopener noreferrer">walk-calc</a></h3>
+            <p class="description">Calories burned on a walk, from distance, time, height and weight. Inputs are kept in local storage.</p>
+            <span class="tech">GXT, TypeScript, Tailwind</span>
+            <a class="demo-link" href="https://lifeart.github.io/walk-calc/" target="_blank" rel="noopener noreferrer">Live demo →</a>
+          </article>
+          <article class="project-card">
+            <span class="year">2024</span>
+            <h3><a href="https://github.com/lifeart/template-gxt" target="_blank" rel="noopener noreferrer">template-gxt</a></h3>
+            <p class="description">Starter template for GXT apps with Vite, TypeScript, QUnit and Tailwind.</p>
+            <span class="tech">GXT, Vite, TypeScript, QUnit</span>
+            <a class="demo-link" href="https://lifeart.github.io/template-gxt/" target="_blank" rel="noopener noreferrer">Live demo →</a>
           </article>
         </div>
       </div>
@@ -667,6 +900,7 @@
             <h3><a href="https://github.com/lifeart/code2prompt" target="_blank" rel="noopener noreferrer">code2prompt</a></h3>
             <p class="description">Turn codebases into LLM-ready prompts. Ship AI features faster with structured context.</p>
             <span class="tech">TypeScript, Vite, Tailwind, GitHub API</span>
+            <a class="demo-link" href="https://lifeart.github.io/code2prompt/" target="_blank" rel="noopener noreferrer">Live demo →</a>
           </article>
           <article class="project-card">
             <span class="year">2019</span>
@@ -685,30 +919,6 @@
             <h3><a href="https://github.com/lifeart/dom-snapshot" target="_blank" rel="noopener noreferrer">dom-snapshot</a></h3>
             <p class="description">Capture and restore DOM state as JSON. Perfect for testing, debugging, time-travel.</p>
             <span class="tech">TypeScript, Babel, DOM Serialization</span>
-          </article>
-        </div>
-      </div>
-
-      <div class="category">
-        <h3 class="category-title">Media & Graphics</h3>
-        <div class="projects-grid">
-          <article class="project-card">
-            <span class="year">2026</span>
-            <h3><a href="https://github.com/lifeart/openrv-web" target="_blank" rel="noopener noreferrer">openrv-web</a></h3>
-            <p class="description">Open RV player for the web. Professional VFX media review in the browser.</p>
-            <span class="tech">TypeScript, WebGL2, Canvas, Vite</span>
-          </article>
-          <article class="project-card">
-            <span class="year">2026</span>
-            <h3><a href="https://github.com/lifeart/gto-js" target="_blank" rel="noopener noreferrer">gto-js</a></h3>
-            <p class="description">Parse and render Open RV files in JavaScript. VFX pipeline meets web tech.</p>
-            <span class="tech">TypeScript, Binary Parsing, Gzip</span>
-          </article>
-          <article class="project-card">
-            <span class="year">2026</span>
-            <h3><a href="https://github.com/lifeart/fla-viewer" target="_blank" rel="noopener noreferrer">fla-viewer</a></h3>
-            <p class="description">View Adobe Flash source files. Preserve and explore legacy animations.</p>
-            <span class="tech">TypeScript, WebCodecs, Canvas 2D</span>
           </article>
         </div>
       </div>
